@@ -1,9 +1,11 @@
 experiment:
   name: exp04.1_credit_pipeline
   description: >
-    Execução de um pipeline supervisionado completo com aumento de capacidade:
-    hidden_dim alterado de 64 para 128 para avaliar impacto na acurácia.
-    Baseado no exp04_pipeline.yaml.
+    Execução de um pipeline supervisionado completo (Capacidade Aumentada):
+    ingestão de dados -> preparação -> treinamento -> avaliação ->
+    registro do modelo e métricas -> versionamento de artefatos.
+    Demonstra a operacionalização do fluxo de ML dentro de uma
+    estrutura rastreável.
 
 data:
   seed: 42
@@ -27,7 +29,7 @@ tracking:
     aula: "06"
     pipeline: supervised
     run_type: pipeline
-    purpose: capacity_adjustment
+    purpose: operational_flow
     dataset: synthetic_credit
 
 runtime:
